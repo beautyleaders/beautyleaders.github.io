@@ -1,5 +1,5 @@
 Beauty Leaders | visual exploration v0.7 (not final design approval)
-Official website: https://beautyleaders.github.io/
+Official website: https://beautyleadersmedia.com/
 GitHub repository: https://github.com/beautyleaders/beautyleaders.github.io
 
 Deploy the design test:

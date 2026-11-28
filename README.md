@@ -2,7 +2,7 @@
 
 This is the real static bilingual Beauty Leaders website, based on the existing published site and its verified content. This change implements a **visual exploration**, not a design approval or a final brand lock.
 
-- Official domain: https://beautyleaders.github.io/
+- Official domain: https://beautyleadersmedia.com/
 - Hosting: GitHub Pages (free)
 - English and Persian / RTL
 - Real user-provided photographs: founder portrait and actual studio. No synthetic guest photos are included.
