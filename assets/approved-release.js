@@ -74,3 +74,18 @@
  if(mobile.matches){refresh();const observer=new MutationObserver(schedule);observer.observe(document.body,{childList:true,subtree:true});}
  mobile.addEventListener?.('change',()=>{if(mobile.matches)refresh()});
 })();
+
+/* Cloudflare Web Analytics: public site only; no cookies or advertising integration. */
+(()=>{
+ 'use strict';
+ if(location.protocol!=='https:'||location.hostname!=='beautyleadersmedia.com')return;
+ const robots=document.querySelector('meta[name="robots"]');
+ if(robots&&/\bnoindex\b/i.test(robots.content))return;
+ if(document.querySelector('script[data-cf-beacon]'))return;
+ const beacon=document.createElement('script');
+ beacon.type='module';
+ beacon.async=true;
+ beacon.src='https://static.cloudflareinsights.com/beacon.min.js';
+ beacon.setAttribute('data-cf-beacon','{"token": "02780b9620ce4b879041caf279969718"}');
+ document.body.appendChild(beacon);
+})();
