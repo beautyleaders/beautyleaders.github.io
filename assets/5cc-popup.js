@@ -7,9 +7,9 @@
   if (!ENABLED || !['/','/index.html','/fa/','/fa/index.html'].includes(location.pathname) || !('HTMLDialogElement' in window) || !HTMLDialogElement.prototype.showModal || document.getElementById('bl5cc-popup')) return;
   const fa = document.documentElement.lang === 'fa';
   const language = fa ? 'fa' : 'en';
-  // Approved files are stored byte-for-byte. FA includes a mockup of Home outside the artwork.
+  // Approved files are stored byte-for-byte. EN includes black margins; FA includes a mockup of Home outside the artwork.
   // The viewing rectangle excludes ONLY that outer mockup; the actual artwork is not clipped or retouched.
-  const view = fa ? {x:164,y:160,w:1258,h:721,cta:[1040,786,1390,844],close:[1384,190,62]} : {x:0,y:0,w:1586,h:992,cta:[78,780,508,850],close:[1506,76,62]};
+  const view = fa ? {x:164,y:160,w:1258,h:721,cta:[1040,786,1390,844],close:[1384,190,62]} : {x:16,y:40,w:1544,h:875,cta:[78,780,508,850],close:[1506,76,62]};
   const src = '/assets/img/5cc-popup/'+language+'.webp';
   const url = fa ? '/fa/partnerships/5cc-2027.html' : '/partnerships/5cc-2027.html';
   const title = fa ? 'رهبران زیبایی، شریک رسمی رسانه‌ای کنگره جهانی 5CC 2027' : 'Beauty Leaders, official media partner of 5CC 2027';
@@ -34,13 +34,15 @@
     if(seenRecently()||document.getElementById('bl5cc-popup'))return;
     const dialog=document.createElement('dialog');dialog.id='bl5cc-popup';dialog.lang=language;dialog.dir=fa?'rtl':'ltr';dialog.setAttribute('aria-label',title);
     const art=document.createElement('div');art.className='bl5cc-art';art.append(image);
-    const cta=document.createElement('a');cta.className='bl5cc-hit bl5cc-cta';cta.href=url;cta.setAttribute('aria-label',label);
+    const cta=document.createElement('a');cta.className='bl5cc-hit bl5cc-cta';cta.href=url;cta.target='_blank';cta.rel='noopener noreferrer';cta.setAttribute('aria-label',label);
     const close=document.createElement('button');close.type='button';close.className='bl5cc-hit bl5cc-close';close.setAttribute('aria-label',fa?'بستن پنجره':'Close popup');close.autofocus=true;
     const pct=(n,d)=>(n/d*100)+'%';const [x0,y0,x1,y1]=view.cta;const [cx,cy,cd]=view.close;
     const vars={'--bl5cc-ratio':String(view.w/view.h),'--bl5cc-image-width':pct(1586,view.w),'--bl5cc-image-left':pct(-view.x,view.w),'--bl5cc-image-top':pct(-view.y,view.h),'--bl5cc-cta-left':pct(x0-view.x,view.w),'--bl5cc-cta-top':pct((y0+y1)/2-view.y,view.h),'--bl5cc-cta-width':pct(x1-x0,view.w),'--bl5cc-cta-height':pct(y1-y0,view.h),'--bl5cc-close-left':pct(cx-view.x,view.w),'--bl5cc-close-top':pct(cy-view.y,view.h),'--bl5cc-close-width':pct(cd,view.w)};
     Object.entries(vars).forEach(([k,v])=>dialog.style.setProperty(k,v));
     dialog.append(art,cta,close);document.body.append(dialog);
     const root=document.documentElement;const previous=document.activeElement;
+    cta.addEventListener('click',()=>dialog.close());
+    cta.addEventListener('auxclick',e=>{if(e.button===1)dialog.close();});
     close.addEventListener('click',()=>dialog.close());
     let outside=false;
     dialog.addEventListener('pointerdown',e=>{outside=e.target===dialog;});
