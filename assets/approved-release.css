@@ -6,7 +6,7 @@ body.page-guests[lang="en"] .bl-guest-list-hero h1,html[lang="en"] body.page-gue
 .bl-photo-hero{position:relative;isolation:isolate;min-height:570px;background:#080808!important;padding:0!important;display:flex;align-items:center;border-bottom:1px solid rgba(241,237,230,.16);overflow:hidden}
 .bl-photo-hero-bg{position:absolute;z-index:-2;inset:0;background-size:cover;background-position:center center;background-repeat:no-repeat}
 .bl-about-hero .bl-photo-hero-bg{background-image:url('img/about-hero-approved.webp')}
-.bl-media-hero .bl-photo-hero-bg{background-image:url('img/media-hero-approved.webp')}
+.bl-media-hero .bl-photo-hero-bg{background-image:url('img/media-hero-approved.jpg')}
 .bl-photo-hero:before{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(90deg,#080808 0%,rgba(8,8,8,.88) 17%,rgba(8,8,8,.35) 47%,rgba(8,8,8,.02) 75%)}
 .bl-photo-hero>.wrap{width:min(1330px,calc(100% - 96px));padding:105px 0 110px;position:relative;z-index:1}
 .bl-photo-hero h1{max-width:690px;margin:0 0 22px;font-size:clamp(3.2rem,5.4vw,6rem);line-height:1.12}
@@ -402,12 +402,12 @@ body.page-index .hero.visual-studio-hero .hero-copy{z-index:3!important}
    Replaces the Media Brief hero artwork only.
    English desktop uses a left reading gutter; Persian desktop uses a right reading gutter.
    Phone and tablet use a dedicated full-width crop with no text overlap. */
-.bl-media-hero .bl-photo-hero-bg{background-image:url('img/media-hero-approved.webp')}
-[dir=rtl] .bl-media-hero .bl-photo-hero-bg{background-image:url('img/media-hero-approved-rtl.webp')!important;transform:none!important}
+.bl-media-hero .bl-photo-hero-bg{background-image:url('img/media-hero-approved.jpg')}
+[dir=rtl] .bl-media-hero .bl-photo-hero-bg{background-image:url('img/media-hero-approved-rtl.jpg')!important;transform:none!important}
 @media screen and (max-width:1024px){
  .bl-media-hero .bl-photo-hero-bg,
  [dir=rtl] .bl-media-hero .bl-photo-hero-bg{
-   background-image:url('img/media-hero-mobile-v6.webp')!important;
+   background-image:url('img/media-hero-mobile-v6.jpg')!important;
    background-position:center center!important;
    transform:none!important;
  }
