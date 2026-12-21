@@ -7,13 +7,13 @@
   if (!ENABLED || !['/','/index.html','/fa/','/fa/index.html'].includes(location.pathname) || !('HTMLDialogElement' in window) || !HTMLDialogElement.prototype.showModal || document.getElementById('bl5cc-popup')) return;
   const fa = document.documentElement.lang === 'fa';
   const language = fa ? 'fa' : 'en';
-  // EN remains unchanged, with only its outer margins excluded from display. FA is the approved full artwork, losslessly encoded.
+  // Existing artwork geometry is unchanged; registration discount copy updated in both languages.
   const view = fa ? {x:0,y:0,w:1654,h:951,iw:1654,ih:951,cta:[1148,821,1623,891],close:[1605,40,44]} : {x:16,y:40,w:1544,h:875,iw:1586,ih:992,cta:[78,780,508,850],close:[1506,76,62]};
-  const src = '/assets/img/5cc-popup/'+language+'.webp'+(fa?'?v=8b31d4ee':'');
+  const src = '/assets/img/5cc-popup/'+language+'.webp'+'?v=20261221-discount';
   const url = fa ? '/fa/partnerships/5cc-2027.html' : '/partnerships/5cc-2027.html';
   const title = fa ? 'رهبران زیبایی، شریک رسمی رسانه‌ای کنگره جهانی 5CC 2027' : 'Beauty Leaders, official media partner of 5CC 2027';
   const label = fa ? 'مشاهده جزئیات همکاری' : 'Explore the partnership';
-  const alt = title + (fa ? '؛ تخفیف ویژه ثبت‌نام برای مخاطبان رهبران زیبایی؛ مادرید، اسپانیا؛ ۲۶ تا ۲۸ شهریور ۱۴۰۶' : '; special registration discount for the Beauty Leaders audience; details to follow; Madrid, Spain, 17–19 September 2027');
+  const alt = title + (fa ? '؛ بیش از ۲۰٪ تخفیف ثبت‌نام برای مخاطبان رهبران زیبایی؛ مادرید، اسپانیا؛ ۲۶ تا ۲۸ شهریور ۱۴۰۶' : '; save over 20% on registration for the Beauty Leaders audience; Madrid, Spain, 17–19 September 2027');
   function seenRecently(){try{const seen=Number(localStorage.getItem(KEY));return seen>0 && Date.now()-seen>=0 && Date.now()-seen<PERIOD;}catch(_){return false;}}
   function remember(){try{localStorage.setItem(KEY,String(Date.now()));}catch(_){}}
   if(seenRecently()) return;
