@@ -1,0 +1,6 @@
+.bl7-link{color:#ddc193;text-decoration:underline;text-decoration-color:#937950;text-underline-offset:.32em;line-height:1.9;overflow-wrap:anywhere}
+.bl7-link:hover{color:#fff;text-decoration-color:currentColor}
+.bl7-link:focus-visible{outline:2px solid #e6ca98;outline-offset:4px}
+.feature-section .home-archive-action{flex-wrap:wrap;align-items:center;gap:14px 28px}
+.bl7-more{margin:1em 0 0;font-size:1rem}
+.feature-section .home-archive-action{gap:0}.feature-section .home-archive-action .bl7-link{display:inline-block;margin:7px 14px;align-self:center;text-align:center}
