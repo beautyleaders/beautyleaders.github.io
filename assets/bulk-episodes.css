@@ -88,3 +88,35 @@ html[lang=fa] body.bl-bulk .bl-archive-head p.bl-archive-sub{font-size:.97rem;li
 
 /* Align the archive count and reset control on the same row. */
 .bl-bulk .bl-archive-tools-right #search-count{margin:0}
+
+/* Selected conversation chapters */
+#story .bl-chapter-grid{row-gap:0;align-items:start;--chapter-rule:12px}
+#story .bl-chapter-grid h2{margin-bottom:32px}
+#story .bl-chapter-grid .bl-ep-article{margin-bottom:22px}
+#story .bl-chapter-grid .bl-ep-source{margin-top:var(--chapter-rule)}
+#story:lang(fa) .bl-chapter-grid{--chapter-rule:12.4px}
+#story .bl-chapter-label{display:flex;align-items:center;gap:14px;color:#d4bd8b;font-size:13px;font-weight:650;margin-bottom:7px}
+#story .bl-chapter-label:after{content:'';height:1px;background:#d7bf8033;flex:1}
+#story .bl-chapter{display:flex;align-items:center;gap:20px;font-size:15px;color:#e9e3d9;text-decoration:none;font-weight:500;line-height:1.95;padding:12px 0}
+#story .bl-chapter:first-of-type{border-bottom:1px solid #ffffff17}
+#story .bl-chapter svg,#story .bl-chapter bdi{color:#d9bd82;flex:none}
+#story .bl-chapter svg{margin-inline-start:auto}
+#story .bl-chapter bdi{font-size:14px;font-weight:500;font-variant-numeric:tabular-nums;line-height:1.25}
+#story:lang(fa) .bl-chapter bdi{padding-left:20px;border-left:1px solid #d7bf8038}
+#story:lang(en) .bl-chapter bdi{padding-right:12px;border-right:1px solid #d7bf8038}
+#story:lang(en) .bl-chapter{gap:12px;font-size:14px;line-height:1.55}
+#story:lang(en) .bl-chapter span{text-wrap:balance}
+#story .bl-chapter:focus-visible{outline:2px solid #d9bd82;outline-offset:2px}
+#story .bl-chapter:hover span{text-decoration:underline;text-underline-offset:4px}
+@media(min-width:900.01px){#story .bl-chapter-label:after{align-self:flex-start;margin-top:var(--chapter-rule)}}
+@media(max-width:900px){
+ #story .bl-chapter-grid{grid-template-columns:minmax(0,1fr)}
+ #story .bl-chapter-grid h2{margin-bottom:16px}
+ #story .bl-chapter-grid .bl-ep-article{margin:22px 0 25px;max-width:100%}
+ #story.bl-ep-editorial .bl-chapter-grid .bl-ep-source{margin-top:28px;max-width:100%}
+}
+@media(max-width:650px){
+ #story .bl-chapter{font-size:14px;gap:10px}
+ #story:lang(fa) .bl-chapter bdi{padding-left:10px}
+}
+@media(max-width:500px){#story:lang(en) .bl-chapter{font-size:13px;gap:9px}}
